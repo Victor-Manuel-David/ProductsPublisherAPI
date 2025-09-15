@@ -1,0 +1,17 @@
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\bin\Debug\net8.0\ProductsPublisher.Application.deps.json
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\bin\Debug\net8.0\ProductsPublisher.Application.dll
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\bin\Debug\net8.0\ProductsPublisher.Application.pdb
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\bin\Debug\net8.0\ProductsPublisher.Domain.dll
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\bin\Debug\net8.0\Shared.Contracts.dll
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\bin\Debug\net8.0\ProductsPublisher.Domain.pdb
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\bin\Debug\net8.0\Shared.Contracts.pdb
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\obj\Debug\net8.0\ProductsPublisher.Application.csproj.AssemblyReference.cache
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\obj\Debug\net8.0\ProductsPublisher.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\obj\Debug\net8.0\ProductsPublisher.Application.AssemblyInfoInputs.cache
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\obj\Debug\net8.0\ProductsPublisher.Application.AssemblyInfo.cs
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\obj\Debug\net8.0\ProductsPublisher.Application.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\obj\Debug\net8.0\Products.0D3197C0.Up2Date
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\obj\Debug\net8.0\ProductsPublisher.Application.dll
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\obj\Debug\net8.0\refint\ProductsPublisher.Application.dll
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\obj\Debug\net8.0\ProductsPublisher.Application.pdb
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Application\obj\Debug\net8.0\ref\ProductsPublisher.Application.dll

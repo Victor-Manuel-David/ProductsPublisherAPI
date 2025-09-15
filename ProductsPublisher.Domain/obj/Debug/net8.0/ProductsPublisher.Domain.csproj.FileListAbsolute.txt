@@ -1,0 +1,11 @@
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\bin\Debug\net8.0\ProductsPublisher.Domain.deps.json
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\bin\Debug\net8.0\ProductsPublisher.Domain.dll
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\bin\Debug\net8.0\ProductsPublisher.Domain.pdb
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\obj\Debug\net8.0\ProductsPublisher.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\obj\Debug\net8.0\ProductsPublisher.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\obj\Debug\net8.0\ProductsPublisher.Domain.AssemblyInfo.cs
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\obj\Debug\net8.0\ProductsPublisher.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\obj\Debug\net8.0\ProductsPublisher.Domain.dll
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\obj\Debug\net8.0\refint\ProductsPublisher.Domain.dll
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\obj\Debug\net8.0\ProductsPublisher.Domain.pdb
+C:\Users\user\Documents\PruebaTécnica\src\ProductsPublisher.Domain\obj\Debug\net8.0\ref\ProductsPublisher.Domain.dll

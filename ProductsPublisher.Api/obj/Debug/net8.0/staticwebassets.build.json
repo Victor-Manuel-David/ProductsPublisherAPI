@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "COnuhQPCSXhlvYHmilSqoqRkHyTKGKWP7j+MInoYuk0=",
+  "Source": "ProductsPublisher.Api",
+  "BasePath": "_content/ProductsPublisher.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
